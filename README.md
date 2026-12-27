@@ -1,7 +1,6 @@
 # Arthur Salmoria — Portfolio
 
-Professional portfolio focused on backend engineering, blockchain infrastructure,
-distributed systems, financial workflows, and security.
+Professional portfolio focused on backend engineering and security.
 
 ## Live site
 
@@ -11,14 +10,14 @@ distributed systems, financial workflows, and security.
 
 - [Nexus Market Observer](https://github.com/salmoriadev/nexus-market-observer) —
   fault-tolerant Rust market-data service with PostgreSQL history and observability.
+- [IpeSign](https://github.com/salmoriadev/IpeSign) — PDF signing in Go with single-use
+  certificates and an append-only PostgreSQL ledger.
 - [TrustWork](https://github.com/salmoriadev/TrustWork) — Base Sepolia milestone
   escrow, evidence digests, and an idempotent event indexer. Testnet only.
-- [FinanceBuddy](https://github.com/salmoriadev/FinanceBuddy) — modular Node.js and
-  NestJS backend for manually managed personal-finance workflows.
 
 Additional project cards cover [AegisIR](https://github.com/salmoriadev/aegisir),
-[IpeSign](https://github.com/salmoriadev/IpeSign), and a
-[digital-signature implementation in Go](https://github.com/salmoriadev/aprendendo_go/tree/main/cripto).
+[FinanceBuddy](https://github.com/salmoriadev/FinanceBuddy), and
+[Preparação DataDriven](https://www.preparacaodatadriven.com.br).
 Each displayed project includes a real product capture or a repository-based
 implementation visual that is explicitly labeled when it is not a product screenshot.
 
