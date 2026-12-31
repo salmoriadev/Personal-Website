@@ -159,10 +159,10 @@
               <h3>IpeSign <span aria-hidden="true">↗</span></h3></a
             >
             <p data-profile="ipesign">
-              What if a signing certificate could only be used once? I worked on
-              a Go API and command-line tool that issue one certificate per PDF
-              and record its use in an append-only ledger. It’s a prototype for
-              exploring digital signatures.
+              I worked on a PDF signing tool that issues a fresh certificate for
+              each document. The tricky part was making sure two requests
+              arriving at the same time couldn’t use the same certificate. We
+              enforce that rule in PostgreSQL.
             </p>
           </article>
           <article>
