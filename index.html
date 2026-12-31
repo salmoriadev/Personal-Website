@@ -3,28 +3,49 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Arthur Salmoria — Backend &amp; Security Engineer</title>
-    <meta name="description" content="Backend and security engineer working with Go, Python, TypeScript, Rust, PostgreSQL and Kubernetes on systems where trust matters." />
+    <title>Arthur Salmoria — Software Engineer</title>
+    <meta
+      name="description"
+      content="Arthur Salmoria, software engineer at LabSEC, UFSC. I work on digital diploma verification in Brazil and build tools in Go and Rust."
+    />
     <meta name="author" content="Arthur de Farias Salmoria" />
-    <meta name="theme-color" content="#f4f1ea" />
+    <meta name="theme-color" content="#faf8f2" />
     <link rel="canonical" href="https://personalwebsite-tau-kohl.vercel.app/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Arthur Salmoria — Portfolio" />
-    <meta property="og:title" content="Arthur Salmoria — Backend &amp; Security Engineer" />
-    <meta property="og:description" content="Go, Python, TypeScript, Rust, PostgreSQL and Kubernetes. Authentication, auditable records and digital signatures." />
-    <meta property="og:url" content="https://personalwebsite-tau-kohl.vercel.app/" />
-    <meta property="og:image" content="https://personalwebsite-tau-kohl.vercel.app/assets/social/og-image.png" />
+    <meta property="og:title" content="Arthur Salmoria — Software Engineer" />
+    <meta
+      property="og:description"
+      content="Software engineer at LabSEC in Florianópolis, Brazil. My work on digital diplomas, backend systems and security."
+    />
+    <meta
+      property="og:url"
+      content="https://personalwebsite-tau-kohl.vercel.app/"
+    />
+    <meta
+      property="og:image"
+      content="https://personalwebsite-tau-kohl.vercel.app/assets/social/og-image.png"
+    />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Arthur Salmoria, Backend and Security Engineer in Florianopolis, Brazil" />
+    <meta
+      property="og:image:alt"
+      content="Arthur Salmoria, Software Engineer in Florianópolis, Brazil"
+    />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Arthur Salmoria — Backend &amp; Security Engineer" />
-    <meta name="twitter:description" content="Go, Python, TypeScript, Rust, PostgreSQL and Kubernetes. Authentication, auditable records and digital signatures." />
-    <meta name="twitter:image" content="https://personalwebsite-tau-kohl.vercel.app/assets/social/og-image.png" />
+    <meta name="twitter:title" content="Arthur Salmoria — Software Engineer" />
+    <meta
+      name="twitter:description"
+      content="Software engineer at LabSEC in Florianópolis, Brazil. My work on digital diplomas, backend systems and security."
+    />
+    <meta
+      name="twitter:image"
+      content="https://personalwebsite-tau-kohl.vercel.app/assets/social/og-image.png"
+    />
     <link href="favicon.svg" rel="icon" type="image/svg+xml" />
     <link href="site.webmanifest" rel="manifest" />
     <link href="style.css" rel="stylesheet" />
-    <script src="script.js" defer></script>
+
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -34,259 +55,432 @@
         "jobTitle": "Software Engineer",
         "email": "mailto:salmoria.dev@gmail.com",
         "url": "https://personalwebsite-tau-kohl.vercel.app/",
-        "sameAs": ["https://www.linkedin.com/in/arthursalmoria/", "https://github.com/salmoriadev"],
-        "alumniOf": {"@type": "CollegeOrUniversity", "name": "Universidade Federal de Santa Catarina", "sameAs": "https://ufsc.br/"},
-        "knowsAbout": ["Backend engineering", "Application security", "Go", "Python", "TypeScript", "Rust", "PostgreSQL", "Kubernetes", "Digital signatures", "Hyperledger Fabric"]
+        "sameAs": [
+          "https://www.linkedin.com/in/arthursalmoria/",
+          "https://github.com/salmoriadev"
+        ],
+        "worksFor": { "@type": "Organization", "name": "LabSEC, UFSC" },
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": "Universidade Federal de Santa Catarina",
+          "sameAs": "https://ufsc.br/"
+        },
+        "knowsAbout": [
+          "Backend engineering",
+          "Application security",
+          "Go",
+          "Python",
+          "TypeScript",
+          "Rust",
+          "PostgreSQL",
+          "Kubernetes",
+          "Digital signatures",
+          "Hyperledger Fabric"
+        ]
       }
     </script>
   </head>
-  <body>
-    <a class="skip-link" href="#main-content">Skip to content</a>
-    <header class="site-header">
-      <div class="nav-shell">
-        <a class="site-brand" href="#top" aria-label="Arthur Salmoria, back to top">
-          Arthur Salmoria
-        </a>
-        <nav class="desktop-nav" aria-label="Primary navigation">
-          <a href="#work">Projects</a><a href="#experience">Experience</a><a href="#about">Background</a><a href="#skills">Capabilities</a><a href="#contact">Contact</a>
-        </nav>
-        <details class="mobile-nav">
-          <summary>Menu</summary>
-          <nav aria-label="Mobile navigation">
-            <a href="#work">Projects</a><a href="#experience">Experience</a><a href="#about">Background</a><a href="#skills">Capabilities</a><a href="#contact">Contact</a>
-          </nav>
-        </details>
-      </div>
+  <body id="top">
+    <a class="skip" href="#main-content">Skip to content</a>
+    <header class="bar">
+      <a href="#top" class="brand" aria-label="AS. Arthur Salmoria, back to top"
+        >AS<span>.</span></a
+      >
+      <nav aria-label="Main">
+        <a href="#experience">Experience</a><a href="#work">Projects</a
+        ><a href="#about">About</a><a href="#contact">Contact</a>
+      </nav>
     </header>
-
     <main id="main-content">
-      <section class="hero" id="top" aria-labelledby="hero-title">
-        <div class="section-shell hero-grid">
-          <div class="hero-copy">
-            <p class="overline">Arthur Salmoria · Florianopolis, Brazil · LATAM</p>
-            <h1 id="hero-title">Backend &amp; Security Engineer</h1>
-            <p class="hero-lead">I build backend systems where trust matters: authentication, auditable records, idempotent processing and digital signatures.</p>
-            <p class="hero-summary">Software Engineer at LabSEC, working on national education systems for Brazil's Ministry of Education. In 2026 I was also a contract engineer at Nexus, where I led an internal CRM from design to production.</p>
-            <div class="button-row" role="group" aria-label="Primary links">
-              <a class="button button-primary" href="#work">View projects</a>
-              <a class="text-action" href="https://github.com/salmoriadev" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-              <a class="text-action" href="https://www.linkedin.com/in/arthursalmoria/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
-            </div>
-            <ul class="hero-stack"><li>Go</li><li>Python</li><li>TypeScript</li><li>Rust</li><li>PostgreSQL</li><li>Kubernetes</li></ul>
+      <section class="hero">
+        <div>
+          <p class="label">Software engineer</p>
+          <h1>Arthur <em>Salmoria</em></h1>
+          <p class="lead">
+            I work on backend systems and security at LabSEC, the computer
+            security lab at UFSC. My main project is the service Brazil’s
+            Ministry of Education uses to verify digital diplomas.
+          </p>
+          <div class="links">
+            <a class="button" href="mailto:salmoria.dev@gmail.com">Email me</a
+            ><a href="https://github.com/salmoriadev">GitHub ↗</a
+            ><a href="https://www.linkedin.com/in/arthursalmoria/"
+              >LinkedIn ↗</a
+            >
           </div>
         </div>
+        <figure>
+          <img
+            src="assets/floripa.svg"
+            width="600"
+            height="390"
+            alt="Hercílio Luz Bridge over the bay at sunset"
+          />
+          <figcaption>Florianópolis, Brazil</figcaption>
+        </figure>
       </section>
-
-      <section class="impact-section" aria-labelledby="impact-title">
-        <div class="section-shell impact-layout">
-          <div class="impact-heading"><p class="overline overline-light">Measured work</p><h2 id="impact-title">Evidence, with context.</h2></div>
-          <div class="impact-groups">
-            <div class="impact-group">
-              <p class="impact-source"><strong>LabSEC</strong><span>Fabric storage benchmark</span></p>
-              <div class="impact-values">
-                <article><strong>87.5%</strong><p>fewer eligible legacy private histories</p></article>
-                <article><strong>66.8%</strong><p>lower observed pvtdataStore growth</p></article>
-              </div>
-              <p class="impact-context">Measured in a controlled local Hyperledger Fabric benchmark.</p>
-            </div>
-            <div class="impact-group">
-              <p class="impact-source"><strong>Nexus Market Observer</strong><span>Public repository</span></p>
-              <div class="impact-values">
-                <article><strong>40+</strong><p>automated tests</p></article>
-                <article><strong>5</strong><p>read-only REST endpoints</p></article>
-              </div>
-              <p class="impact-context">Repository test suite and documented API surface.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="content-section" id="work" aria-labelledby="work-title">
-        <div class="section-shell">
-          <header class="section-heading">
-            <p class="overline">Projects</p>
-            <h2 id="work-title">Backend systems with observable failure modes.</h2>
-            <p>Projects where financial rules, chain state, recovery, and data ownership are part of the architecture—not an afterthought.</p>
-          </header>
-
-          <article class="featured-project project-card">
-            <figure class="project-media project-media-dark">
-              <img src="assets/projects/nexus-market-observer.webp" alt="Grafana dashboard for Nexus Market Observer running its deterministic replay pipeline" width="1440" height="900" loading="lazy" decoding="async" />
-              <figcaption>Real Grafana capture · deterministic replay mode</figcaption>
-            </figure>
-            <div class="project-content featured-summary">
-              <div class="project-meta"><p>Featured · Rust backend</p><span>Unofficial Nexus project</span></div>
-              <h3>Nexus Market Observer</h3>
-              <p class="project-lead">An independent, fault-tolerant Rust service built around the official Nexus Exchange SDK to ingest, validate, persist, and observe market data.</p>
-              <p>It preserves decimal precision, exposes gaps and stale state, and keeps its API behavior explicit while upstream data or PostgreSQL recovers.</p>
-              <div class="project-actions">
-                <a class="button button-primary" href="https://github.com/salmoriadev/nexus-market-observer" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a>
-                <a class="inline-link" href="https://github.com/salmoriadev/nexus-market-observer/blob/main/docs/decisions.md" target="_blank" rel="noopener noreferrer">Architecture decisions <span aria-hidden="true">↗</span></a>
-                <a class="inline-link" href="https://github.com/salmoriadev/nexus-market-observer/blob/main/docs/demo-script.md" target="_blank" rel="noopener noreferrer">Demo guide <span aria-hidden="true">↗</span></a>
-              </div>
-            </div>
-            <div class="featured-details">
-              <div class="case-note"><h4>Engineering response</h4><p>A bounded Tokio pipeline maintains a validated in-memory order book, stores source-isolated history, detects sequence gaps, and resynchronizes from REST without hiding reconnecting, resyncing, stale, or degraded states.</p></div>
-              <ul class="evidence-list evidence-columns"><li>5 read-only REST endpoints</li><li>Decimal-safe order-book analytics</li><li>PostgreSQL source-isolated history</li><li>Replay and public Testnet-live modes</li><li>Database outage recovery</li><li>40+ automated tests and GitHub Actions CI</li><li>Docker Compose and Prometheus</li><li>10-panel Grafana dashboard</li></ul>
-              <ul class="tech-list"><li>Rust</li><li>Tokio</li><li>Axum</li><li>SQLx</li><li>PostgreSQL</li><li>Docker</li><li>Prometheus</li><li>Grafana</li></ul>
-              <p class="project-note">Personal project. Not an official Nexus product and not endorsed by Nexus. It does not execute trades or use credentials. Replay data is always labeled; live mode uses public Testnet data only.</p>
-            </div>
+      <section id="experience" class="split">
+        <h2>Experience</h2>
+        <div>
+          <article>
+            <p class="date">Nov 2025 – Present</p>
+            <h3>LabSEC · UFSC</h3>
+            <strong>Software Engineer</strong>
+            <p>
+              I’m the primary engineer on the Digital Diploma Conformity
+              Verifier. I maintain the Go API, React app and Kubernetes
+              deployments, and work directly with the Ministry’s technical team.
+            </p>
+            <p>
+              When the signature service was offline, people sometimes saw a
+              generic timeout. I changed how the API handles that failure so the
+              verifier can tell them to try again later. A failed check and an
+              invalid diploma mean very different things.
+            </p>
+            <details>
+              <summary>Document privacy and academic records</summary>
+              <p>
+                I also masked personal identifiers in the document viewer,
+                blocked external XML references and separated Kubernetes
+                readiness checks from liveness checks.
+              </p>
+              <p>
+                Before the verifier, I worked on RRDES, a network for sharing
+                academic records. I wrote Go code that prevents institutions
+                from registering revoked diplomas and built the consent logic
+                for sharing private records between universities.
+              </p>
+              <p>
+                I worked on retention policies for Hyperledger Fabric, wrote
+                tools to test data deletion and documented the network’s
+                authentication model for the Ministry.
+              </p>
+            </details>
           </article>
-
-          <div class="project-grid">
-            <article class="project-card standard-project">
-              <figure class="project-media project-media-contain project-media-dark">
-                <img src="assets/projects/ipesign-architecture.svg" alt="Architecture diagram of IpeSign's PDF hashing, single-use X.509 certificate, signing, and ledger flow" width="1280" height="720" loading="lazy" decoding="async" />
-                <figcaption>Repository-based implementation map · not a product UI</figcaption>
-              </figure>
-              <div class="project-content">
-                <div class="project-meta"><p>Go backend · Digital signatures</p><span>Open source</span></div>
-                <h3>IpeSign</h3>
-                <p class="project-lead">Signs PDFs with an Ed25519 certificate created for a single document.</p>
-                <p>The document key is erased after signing, and each certificate is recorded in an append-only, tamper-evident PostgreSQL ledger. Includes an API, a CLI and a web interface.</p>
-                <ul class="evidence-list"><li>Root CA, issuing CA and one-document certificate chain</li><li>Database constraints that block certificate reuse under concurrency</li><li>Append-only runtime role and forced row-level security</li><li>Strict CSP, rate limits and request limits</li></ul>
-                <ul class="tech-list"><li>Go</li><li>PostgreSQL</li><li>Ed25519</li><li>X.509</li><li>Supabase Auth</li><li>Docker</li></ul>
-                <div class="project-actions">
-                  <a class="button button-secondary" href="https://github.com/salmoriadev/IpeSign" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a>
-                  <a class="inline-link" href="https://github.com/salmoriadev/IpeSign/blob/master/docs/SECURITY_ARCHITECTURE.md" target="_blank" rel="noopener noreferrer">Security architecture <span aria-hidden="true">↗</span></a>
-                </div>
-                <p class="project-note">Current limit: no PAdES, and not a qualified electronic signature.</p>
-              </div>
-            </article>
-            <article class="project-card standard-project">
-              <figure class="project-media project-media-contain trustwork-media">
-                <img src="assets/projects/trustwork.webp" alt="TrustWork project preview describing a Base Sepolia testnet escrow and digest-only evidence" width="1280" height="640" loading="lazy" decoding="async" />
-                <figcaption>Repository social preview · testnet scope</figcaption>
-              </figure>
-              <div class="project-content">
-                <div class="project-meta"><p>Smart contracts · Payments</p><span class="status-caution">Early access</span></div>
-                <h3>TrustWork</h3>
-                <p class="project-lead">A milestone-based USDC escrow that makes funding, delivery evidence, disputes, and settlement explicit and verifiable.</p>
-                <p>A Solidity state machine handles funding, release, revisions, timeouts, cancellation, disputes, and pausing. EIP-4361 authentication, receipt tracking, and an idempotent FastAPI indexer connect confirmed EVM state to PostgreSQL.</p>
-                <ul class="evidence-list"><li>Browser-side SHA-256 evidence digests; original files stay with the user</li><li>Confirmed-block reconciliation and Base Sepolia enforcement</li><li>Foundry unit, fuzz, and invariant tests</li><li>CodeQL, Slither, Trivy, dependency audits, and SBOM</li></ul>
-                <ul class="tech-list"><li>Solidity</li><li>Foundry</li><li>FastAPI</li><li>PostgreSQL</li><li>EVM</li><li>Base Sepolia</li></ul>
-                <div class="project-actions">
-                  <a class="button button-secondary" href="https://github.com/salmoriadev/TrustWork" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a>
-                  <a class="inline-link" href="https://github.com/salmoriadev/TrustWork#architecture" target="_blank" rel="noopener noreferrer">Architecture <span aria-hidden="true">↗</span></a>
-                  <a class="inline-link" href="https://github.com/salmoriadev/TrustWork/blob/main/docs/deployment.md" target="_blank" rel="noopener noreferrer">Deployment status <span aria-hidden="true">↗</span></a>
-                </div>
-                <p class="project-note">Early access · Testnet only · Dedicated public deployment pending. No real money, private-file storage, external audit, or commercial availability.</p>
-              </div>
-            </article>
-
-          </div>
-
-          <div class="project-tier-heading">
-            <div><p class="overline">Additional systems</p><h3>Security, finance, and education.</h3></div>
-            <p>Focused products and prototypes with narrower scope and explicit constraints.</p>
-          </div>
-          <div class="more-project-grid">
-            <article class="small-project-card">
-              <figure class="small-project-media small-project-media-dark"><img src="assets/projects/aegisir.webp" alt="AegisIR investigation workspace showing a synthetic SSH compromise case, supported claims, evidence metrics, and MITRE ATT&amp;CK navigation" width="1440" height="810" loading="lazy" decoding="async" /><figcaption>Real capture of the working prototype · synthetic example case</figcaption></figure>
-              <div class="small-project-content"><p class="project-kicker">Security backend · Incident investigation</p><h3>AegisIR</h3><p>A SOC and Blue Team workbench that turns Linux authentication and Google Cloud IAM telemetry into chronological evidence, testable claims, MITRE ATT&amp;CK candidates, and human-approved containment simulations.</p><p class="constraint">Working prototype with synthetic data. No real cloud, host, SIEM, or EDR connector.</p><a class="inline-link" href="https://github.com/salmoriadev/aegisir" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a></div>
-            </article>
-            <article class="small-project-card">
-              <figure class="small-project-media"><img src="assets/projects/financebuddy.webp" alt="FinanceBuddy landing page showing a dashboard with synthetic financial records" width="1280" height="800" loading="lazy" decoding="async" /><figcaption>Published application · synthetic product data</figcaption></figure>
-              <div class="small-project-content"><p class="project-kicker">Node.js · NestJS · PostgreSQL</p><h3>FinanceBuddy</h3><p>A personal-finance platform for cash flow, budgets, goals, reports and investments, with rotating HttpOnly refresh cookies, CSRF protection, rate limiting and security checks in CI.</p><p class="constraint">Manual financial records only. No bank or brokerage integration.</p><a class="inline-link" href="https://github.com/salmoriadev/FinanceBuddy" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a></div>
-            </article>
-            <article class="small-project-card">
-              <figure class="small-project-media"><img src="assets/projects/datadriven.webp" alt="Preparação DataDriven landing page, in Portuguese" width="1280" height="729" loading="lazy" decoding="async" /><figcaption>Published website · in Portuguese</figcaption></figure>
-              <div class="small-project-content"><p class="project-kicker">Founder · Jan 2026 to Jun 2026</p><h3>Preparação DataDriven</h3><p>A study platform for students taking UFSC's entrance exam. I took it from a score calculator to a full study planner, with server-side premium access and Mercado Pago billing using idempotent processing and signed webhooks.</p><p class="constraint">The product is in Portuguese.</p><a class="inline-link" href="https://www.preparacaodatadriven.com.br" target="_blank" rel="noopener noreferrer">Open website <span aria-hidden="true">↗</span></a></div>
-            </article>
-          </div>
-          <a class="all-repositories" href="https://github.com/salmoriadev?tab=repositories" target="_blank" rel="noopener noreferrer">Explore all repositories <span aria-hidden="true">↗</span></a>
-        </div>
-      </section>
-
-      <section class="experience-section" id="experience" aria-labelledby="experience-title">
-        <div class="section-shell">
-          <header class="section-heading"><p class="overline">Professional experience</p><h2 id="experience-title">Backend work where mistakes have consequences.</h2></header>
-          <article class="experience-card">
-            <header class="experience-header">
-              <div><p class="date-label">Dec 2026 — Present</p><h3>Software Engineer</h3><p>Digital Diploma Conformity Verifier · LabSEC, UFSC</p></div>
-              <p class="experience-summary">Primary engineer on the Ministry of Education platform that checks the digital signatures, schemas and regulatory data of diplomas issued across Brazil.</p>
-            </header>
-            <div class="workstream-grid">
-              <article><span>01</span><h4>Verification</h4><p>Maintain and extend schema, signature and regulatory checks across a Go API and a React/TypeScript web app.</p></article>
-              <article><span>02</span><h4>Failure handling</h4><p>Mapped signature-service failures to a dedicated 503 response and error page, and realigned timeouts so users see the real error instead of a gateway timeout.</p></article>
-              <article><span>03</span><h4>Delivery</h4><p>Run releases and the internal Docker, Kubernetes/Helm, KrakenD and PostgreSQL environments.</p></article>
-            </div>
+          <article>
+            <p class="date">Sep – Nov 2026</p>
+            <h3>Nexus</h3>
+            <strong>Software Engineer · Contract, remote</strong>
+            <p>
+              I led the development of an internal CRM from the first designs
+              through launch. The sales team could follow an account’s history
+              in one place. I used a PostgreSQL queue so we could safely retry
+              events without duplicating them.
+            </p>
+            <details>
+              <summary>Forecasting and infrastructure</summary>
+              <p>
+                I also led the Data Science Engine project. I used pull request
+                history to forecast merge times and throughput up to four weeks
+                ahead, then checked the forecasts against past outcomes. I added
+                uncertainty intervals to CRM reports so a handful of deals
+                wouldn’t look like a trend.
+              </p>
+              <p>
+                I investigated discrepancies in CI usage, added monitoring for
+                Cloud Run with Terraform and replaced a long-lived key with
+                Workload Identity Federation.
+              </p>
+            </details>
           </article>
-          <article class="experience-card">
-            <header class="experience-header">
-              <div><p class="date-label">Sep 2026 — Nov 2026</p><h3>Software Engineer (contract)</h3><p>Nexus · Remote</p></div>
-              <p class="experience-summary">Contract engineer at an enterprise AI infrastructure company.</p>
-            </header>
-            <div class="workstream-grid">
-              <article><span>01</span><h4>Internal CRM</h4><p>Led development from design to production, with account timelines, funnel analytics and integration of outreach events.</p></article>
-              <article><span>02</span><h4>Reliable data</h4><p>Built idempotent ingestion, durable event queues and bounded retries into the data platform.</p></article>
-              <article><span>03</span><h4>Cloud</h4><p>Wrote Terraform monitoring for Cloud Run and moved a workflow to Workload Identity Federation, removing its static key.</p></article>
-            </div>
+          <article>
+            <p class="date">Jan – Jun 2026</p>
+            <h3>
+              <a href="https://www.preparacaodatadriven.com.br" lang="pt-BR"
+                >Preparação DataDriven ↗</a
+              >
+            </h3>
+            <strong>Founder &amp; Full-Stack Developer</strong>
+            <p>
+              I started with a score calculator for students taking UFSC’s
+              entrance exam. It grew into a study planner. I worked with another
+              developer and built the subscription flow around Mercado Pago,
+              including checks for duplicate payment notifications.
+            </p>
           </article>
-          <article class="experience-card">
-            <header class="experience-header">
-              <div><p class="date-label">Nov 2025 — Dec 2026</p><h3>Software Engineer</h3><p>RRDES · LabSEC, UFSC</p></div>
-              <p class="experience-summary">Built production-oriented Go backend and Hyperledger Fabric infrastructure for RRDES, Brazil's higher-education academic-record traceability network.</p>
-            </header>
-            <div class="workstream-grid">
-              <article><span>01</span><h4>Private-data lifecycle</h4><p>Designed deterministic key-level purge planning and operational tooling for Fabric Private Data Collections. In a controlled local benchmark, the work reduced eligible private histories by 87.5%, observed pvtdataStore growth by 66.8%, and total peer-storage growth by 35.7%.</p></article>
-              <article><span>02</span><h4>Revoked diplomas</h4><p>Delivered an end-to-end workflow across Go APIs, XML/XSD validation, web interfaces, formatters, and dedicated chaincode—blocking revoked diplomas at write time while preserving backward-compatible reads.</p></article>
-              <article><span>03</span><h4>Consent and private-data sharing</h4><p>Led the on-chain consent core and helped define a privacy-preserving flow between institutions using authenticated context, Fabric events, mTLS, transient fields, destination PDCs, and revocation-driven purge.</p></article>
-            </div>
-            <div class="text-links"><a href="https://www.linkedin.com/company/labsec-ufsc" target="_blank" rel="noopener noreferrer">LabSEC <span aria-hidden="true">↗</span></a><a href="https://www.gov.br/governodigital/pt-br/estrategias-e-governanca-digital/startupgovbr/old_2025_startups" target="_blank" rel="noopener noreferrer">Public RRDES overview <span aria-hidden="true">↗</span></a></div>
+          <article>
+            <p class="date">Dec 2023 – Jun 2025</p>
+            <h3>Freelance</h3>
+            <strong>Video Editor &amp; VFX Artist</strong>
+            <p>
+              Before software, I edited videos and created visual effects for
+              clients, from the initial brief to the final cut.
+            </p>
           </article>
         </div>
       </section>
-
-      <section class="content-section background-section" id="about" aria-labelledby="about-title">
-        <div class="section-shell">
-          <header class="section-heading"><p class="overline">Background</p><h2 id="about-title">Education, credentials, and languages.</h2></header>
-          <div class="background-grid">
-            <article class="education-card"><p class="card-label">Education</p><h3>B.S. in Information Systems</h3><p>Universidade Federal de Santa Catarina</p><p>Mar 2025 — Expected Jul 2029</p><div class="academic-index"><strong>9.21 / 10.0</strong><span>Academic Performance Index · 2025.2</span></div><a class="inline-link" href="https://sin.ufsc.br/sobre-o-curso/descricao/" target="_blank" rel="noopener noreferrer">View the UFSC program <span aria-hidden="true">↗</span></a></article>
-            <article class="credentials-card"><p class="card-label">Selected credentials</p><ul>
-              <li><a href="https://www.credly.com/badges/a2170c8c-d439-4a04-8eae-6ec5c594f957/" target="_blank" rel="noopener noreferrer">AWS Knowledge: Security Champion <span aria-hidden="true">↗</span></a><span>AWS Skill Builder digital badge</span></li>
-              <li><a href="https://www.coursera.org/account/accomplishments/specialization/MN8ZIRD8OID3" target="_blank" rel="noopener noreferrer">Google Cybersecurity Professional Certificate <span aria-hidden="true">↗</span></a><span>Google · Coursera</span></li>
-              <li><a href="https://www.credly.com/badges/96c1ff64-8754-4b1f-9903-ebae95d90f21/linked_in_profile" target="_blank" rel="noopener noreferrer">IBM SOC in Practice <span aria-hidden="true">↗</span></a><span>IBM digital credential</span></li>
-            </ul><a class="inline-link" href="https://www.linkedin.com/in/arthursalmoria/details/certifications/" target="_blank" rel="noopener noreferrer">View all credentials on LinkedIn <span aria-hidden="true">↗</span></a></article>
-            <article class="languages-card"><p class="card-label">Languages</p><dl><div><dt>Portuguese</dt><dd>Native</dd></div><div><dt>English</dt><dd>Fluent</dd></div><div><dt>Spanish</dt><dd>Intermediate</dd></div></dl></article>
-          </div>
+      <section id="work">
+        <div class="heading">
+          <h2>Selected projects</h2>
+          <a href="https://github.com/salmoriadev?tab=repositories"
+            >All repositories ↗</a
+          >
+        </div>
+        <div class="grid">
+          <article>
+            <img
+              src="assets/projects/brasa.webp"
+              width="1200"
+              height="836"
+              alt="Brasa finding a regular expression compiled on every request"
+              loading="lazy"
+            />
+            <p class="label">Go · Profiling</p>
+            <h3><a href="https://github.com/salmoriadev/brasa">Brasa ↗</a></h3>
+            <p>
+              How often do different services waste CPU on the same thing? I
+              built Brasa to compare profiles across Go services. It only opens
+              a pull request if the tests pass and a benchmark shows an
+              improvement. I tested it locally with sample services.
+            </p>
+          </article>
+          <article>
+            <img
+              src="assets/projects/nexus-market-observer.webp"
+              alt="Grafana dashboard during a replay of market data"
+              width="1440"
+              height="900"
+              loading="lazy"
+            />
+            <p class="label">Rust · Tokio · PostgreSQL</p>
+            <h3>
+              <a href="https://github.com/salmoriadev/nexus-market-observer"
+                >Nexus Market Observer ↗</a
+              >
+            </h3>
+            <p>
+              If an exchange feed skips a message, the order book can look
+              correct long after it’s out of date. My service flags the gap and
+              rebuilds the book from a fresh snapshot. This is an independent
+              project using replay data and the public testnet.
+            </p>
+          </article>
+        </div>
+        <div class="index">
+          <details open>
+            <summary>More projects</summary>
+            <dl>
+              <dt>
+                <a href="https://github.com/salmoriadev/IpeSign">IpeSign ↗</a>
+              </dt>
+              <dd>
+                A Go API and CLI for signing PDFs. Each document gets a
+                single-use Ed25519 certificate, and PostgreSQL keeps an
+                append-only record. This is an experiment in certificate
+                management, not a qualified signature service.
+              </dd>
+              <dt>DefiPay</dt>
+              <dd>
+                I built a stablecoin payments prototype on Base Sepolia. A
+                separate Rust program checks the double-entry ledger. The Pix
+                payout partner is simulated.
+              </dd>
+              <dt>
+                <a href="https://github.com/salmoriadev/TrustWork"
+                  >TrustWork ↗</a
+                >
+              </dt>
+              <dd>
+                Milestone escrow in Solidity. The contract handles revisions and
+                disputes using test USDC on Base Sepolia. Files stay with their
+                owners.
+              </dd>
+              <dt>
+                <a href="https://github.com/salmoriadev/FinanceBuddy"
+                  >FinanceBuddy ↗</a
+                >
+              </dt>
+              <dd>
+                A personal finance tracker for manually recorded expenses,
+                budgets and investments. I built the API with NestJS and
+                PostgreSQL.
+                <a href="https://financebuddy-five.vercel.app/"
+                  >Try the demo ↗</a
+                >
+              </dd>
+              <dt>
+                <a href="https://github.com/salmoriadev/aegisir">AegisIR ↗</a>
+              </dt>
+              <dd>
+                A Python workbench for investigating security incidents. It
+                turns synthetic Linux and Google Cloud logs into a timeline and
+                links each finding to its evidence. Containment actions are
+                simulated.
+              </dd>
+            </dl>
+          </details>
+          <details>
+            <summary>Collaborations, coursework and experiments</summary>
+            <dl>
+              <dt>QR Access</dt>
+              <dd>
+                I built a guest check-in prototype for Ipê Village with
+                temporary invitations, one-time passwords and rotating QR codes.
+              </dd>
+              <dt>
+                <a href="https://github.com/salmoriadev/event-passport"
+                  >Event Passport ↗</a
+                >
+              </dt>
+              <dd>
+                I helped connect the event platform to physical access controls
+                and improved how it syncs entry records.
+              </dd>
+              <dt>Stockfee</dt>
+              <dd>
+                Three classmates and I built a coffee inventory system that
+                tracks expiry dates, financial indicators and changes to stock.
+              </dd>
+              <dt>
+                <a
+                  href="https://github.com/salmoriadev/ine5611-clinica-concorrente"
+                  >Clinic simulation ↗</a
+                >
+              </dt>
+              <dd>
+                Our operating systems team used 11 cooperating processes to
+                simulate scheduling and patient care in Python.
+              </dd>
+              <dt>
+                <a href="https://github.com/salmoriadev/rinha-backend-2023-go"
+                  >Rinha de Backend ↗</a
+                >
+              </dt>
+              <dd>
+                I used the 2023 and 2024 challenges to practice load testing and
+                concurrency control with Go, Nginx and PostgreSQL.
+              </dd>
+              <dt>Security labs</dt>
+              <dd>
+                I studied certificate issuance and validation in
+                <a href="https://github.com/salmoriadev/aprendendo_go">Go ↗</a>
+                and worked through
+                <a href="https://github.com/salmoriadev/Cryptopals_Java"
+                  >Cryptopals in Java ↗</a
+                >.
+              </dd>
+              <dt>
+                <a href="https://github.com/salmoriadev/IaaCalculator"
+                  >UFSC tools ↗</a
+                >
+              </dt>
+              <dd>
+                I built a desktop grade calculator with Go and Fyne and a web
+                calculator for UFSC’s entrance exam.
+              </dd>
+            </dl>
+          </details>
         </div>
       </section>
-
-      <section class="content-section capabilities-section" id="skills" aria-labelledby="skills-title">
-        <div class="section-shell">
-          <header class="section-heading split-heading capabilities-heading">
-            <div><p class="overline">Capabilities</p><h2 id="skills-title">Tools I use to ship and verify systems.</h2></div>
-            <p>Technologies used across my professional work and current repositories, grouped by engineering responsibility.</p>
-          </header>
-          <div class="capability-list">
-            <article>
-              <header class="capability-title"><span aria-hidden="true">01</span><div><h3>Languages</h3><p>Implementation, scripting, data, and smart-contract work.</p></div></header>
-              <ul><li>Go</li><li>Rust</li><li>TypeScript</li><li>Python</li><li>Solidity</li><li>SQL</li><li>Bash</li></ul>
-            </article>
-            <article>
-              <header class="capability-title"><span aria-hidden="true">02</span><div><h3>Backend &amp; data</h3><p>Service boundaries, persistence, and API delivery.</p></div></header>
-              <ul><li>Node.js</li><li>NestJS</li><li>FastAPI</li><li>Axum</li><li>REST APIs</li><li>PostgreSQL</li><li>Prisma</li><li>SQLx</li><li>Redis</li><li>React</li><li>CouchDB</li><li>LevelDB</li><li>MongoDB (coursework)</li></ul>
-            </article>
-            <article>
-              <header class="capability-title"><span aria-hidden="true">03</span><div><h3>Infrastructure &amp; blockchain</h3><p>Delivery, cloud, observability, and ledger integration.</p></div></header>
-              <ul><li>Docker</li><li>Kubernetes</li><li>Helm</li><li>GCP</li><li>Terraform</li><li>Linux</li><li>Hyperledger Fabric</li><li>Fabric Gateway</li><li>EVM</li><li>Foundry</li><li>GitHub Actions</li><li>GitLab CI/CD</li><li>Prometheus</li><li>Grafana</li></ul>
-            </article>
-            <article>
-              <header class="capability-title"><span aria-hidden="true">04</span><div><h3>Security</h3><p>Identity, authorization, transport, and signatures.</p></div></header>
-              <ul><li>OAuth 2.0 / OIDC</li><li>JWT</li><li>RBAC</li><li>TLS / mTLS</li><li>X.509 / PKI</li><li>Keycloak</li></ul>
-            </article>
-          </div>
+      <section class="split" id="about">
+        <h2>About me</h2>
+        <div>
+          <h3>Information Systems at UFSC</h3>
+          <p>
+            I’m studying for a bachelor’s degree at the Federal University of
+            Santa Catarina in Florianópolis. I started in March 2025 and expect
+            to graduate in July 2029.
+          </p>
+          <p>
+            Portuguese is my first language. I’m fluent in English and speak
+            intermediate Spanish.
+          </p>
+          <details>
+            <summary>Education and community</summary>
+            <p>
+              I finished high school at COC Florianópolis / Escola SEB in 2024.
+              At UFSC I received an academic performance certificate in 2025 and
+              earned a semester average of 9.21/10 in the second half of that
+              year.
+            </p>
+            <p>
+              I presented Information Systems at UFSC’s 2025 course fair. From
+              August to December 2026, I volunteered as a Google Student
+              Ambassador in a national program on responsible AI use at
+              universities.
+            </p>
+          </details>
+          <details>
+            <summary>Security training and credentials</summary>
+            <p>
+              In August 2026 I spent ten days at the Ciberlac Cybersecurity
+              School at UFSC, studying topics including post-quantum
+              cryptography and competing in the Capture the Flag challenges.
+            </p>
+            <ul>
+              <li>
+                <a
+                  href="https://www.coursera.org/account/accomplishments/specialization/MN8ZIRD8OID3"
+                  >Google Cybersecurity Professional Certificate ↗</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.credly.com/badges/a2170c8c-d439-4a04-8eae-6ec5c594f957/"
+                  >AWS Knowledge: Security Champion ↗</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.credly.com/badges/96c1ff64-8754-4b1f-9903-ebae95d90f21/"
+                  >IBM Security Operations Center in Practice ↗</a
+                >
+              </li>
+            </ul>
+            <p>
+              I’ve also completed courses in Java backend development and
+              test-driven development (DIO), information security (Fundação
+              Bradesco), cloud computing (CIEE), data science (IE University)
+              and AI Essentials (Google).
+            </p>
+          </details>
+          <details id="skills">
+            <summary>Tools and technologies</summary>
+            <dl>
+              <dt>Languages</dt>
+              <dd>Go, TypeScript, Python, Rust, SQL, Solidity, Java, Bash</dd>
+              <dt>Web</dt>
+              <dd>
+                Node.js, NestJS, FastAPI, Axum, Tokio, React, Next.js, Vite,
+                Tailwind CSS
+              </dd>
+              <dt>Data</dt>
+              <dd>
+                PostgreSQL, Redis, CouchDB, LevelDB, Prisma, SQLx, Drizzle,
+                SQLAlchemy, Jupyter, Bayesian forecasting
+              </dd>
+              <dt>Security</dt>
+              <dd>
+                OAuth 2.0, OIDC, PKCE, Keycloak, mTLS, X.509, JWT, role-based
+                access control
+              </dd>
+              <dt>Blockchain</dt>
+              <dd>Hyperledger Fabric, EVM, Foundry, viem</dd>
+              <dt>Infrastructure</dt>
+              <dd>
+                Docker, Kubernetes, Helm, Terraform, Google Cloud, AWS, GitHub
+                Actions, GitLab CI/CD, Prometheus, Grafana
+              </dd>
+              <dt>Testing</dt>
+              <dd>Vitest, Jest, Stryker, Postman, Semgrep, Trivy, Gitleaks</dd>
+            </dl>
+          </details>
         </div>
       </section>
-
-      <section class="contact-section" id="contact" aria-labelledby="contact-title">
-        <div class="section-shell contact-shell">
-          <div><p class="overline overline-light">Contact</p><h2 id="contact-title">Let's build reliable systems.</h2><p>I'm open to backend, platform and security roles, in Brazil or remote.</p></div>
-          <div class="contact-actions"><a class="button button-on-dark" href="mailto:salmoria.dev@gmail.com">Email me</a><a href="https://www.linkedin.com/in/arthursalmoria/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a><a href="https://github.com/salmoriadev" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
-        </div>
+      <section id="contact">
+        <h2>Get in touch</h2>
+        <p>
+          I’m open to backend, platform and security roles in Brazil or remote.
+        </p>
+        <a class="email" href="mailto:salmoria.dev@gmail.com"
+          >salmoria.dev@gmail.com ↗</a
+        >
       </section>
     </main>
-    <footer class="site-footer"><div class="section-shell"><p>Arthur Salmoria · Backend &amp; Security Engineer</p><p>Florianopolis, Brazil · 2026</p></div></footer>
+    <footer>
+      <a href="https://github.com/salmoriadev">GitHub ↗</a
+      ><a href="https://www.linkedin.com/in/arthursalmoria/">LinkedIn ↗</a
+      ><a href="#top">Back to top ↑</a>
+    </footer>
   </body>
 </html>

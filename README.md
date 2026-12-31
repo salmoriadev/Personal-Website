@@ -1,73 +1,17 @@
-# Arthur Salmoria — Portfolio
+# Arthur Salmoria
 
-Professional portfolio focused on backend engineering and security.
+[Portfolio](https://personalwebsite-tau-kohl.vercel.app/) · Software engineering, backend systems and security.
 
-## Live site
+The site is static HTML and CSS. Vercel serves the repository directly. No build, runtime API, or JavaScript is required.
 
-[personalwebsite-tau-kohl.vercel.app](https://personalwebsite-tau-kohl.vercel.app/)
+Run `python3 -m http.server 8000` in the repository root and visit http://localhost:8000/.
 
-## Featured projects
+## Updating the portfolio
 
-- [Nexus Market Observer](https://github.com/salmoriadev/nexus-market-observer) —
-  fault-tolerant Rust market-data service with PostgreSQL history and observability.
-- [IpeSign](https://github.com/salmoriadev/IpeSign) — PDF signing in Go with single-use
-  certificates and an append-only PostgreSQL ledger.
-- [TrustWork](https://github.com/salmoriadev/TrustWork) — Base Sepolia milestone
-  escrow, evidence digests, and an idempotent event indexer. Testnet only.
+Edit the public copy in `index.html`. Check roles and dates against the public version of the master résumé, then verify project claims and links against their repositories. Keep private metrics, personal documents and unconfirmed claims out of the site. Update the metadata, social preview and sitemap when the corresponding content changes.
 
-Additional project cards cover [AegisIR](https://github.com/salmoriadev/aegisir),
-[FinanceBuddy](https://github.com/salmoriadev/FinanceBuddy), and
-[Preparação DataDriven](https://www.preparacaodatadriven.com.br).
-Each displayed project includes a real product capture or a repository-based
-implementation visual that is explicitly labeled when it is not a product screenshot.
+The featured images show [Brasa](https://github.com/salmoriadev/brasa) analyzing a sample service and [Nexus Market Observer](https://github.com/salmoriadev/nexus-market-observer) replaying market data. Both are personal projects.
 
-## Technology
+Before publishing, check keyboard navigation, disclosure controls, the 404 page, narrow screens and external links.
 
-The site remains intentionally small: semantic HTML5, modern CSS, optimized WebP
-assets, lightweight SVG diagrams, and a small vanilla JavaScript enhancement for the
-mobile navigation. There is no client-side framework or runtime data dependency. The
-visual system uses warm paper tones, deep blue, and a restrained clay accent with
-system sans-serif typography and monospace reserved for technical tags.
-
-## Local development
-
-Serve the repository from its root so absolute and relative asset links behave like
-the production deployment:
-
-```bash
-python3 -m http.server 8000
-```
-
-Then open `http://localhost:8000/`.
-
-## Accessibility and performance
-
-- Semantic landmarks and a single page-level heading
-- Skip link, visible focus states, keyboard-operable navigation, and 44 px controls
-- Responsive layouts tested from 360 px through 1440 px
-- Reduced-motion support and useful alternative text
-- Width and height attributes on images to reduce layout shift
-- No framework, icon font, analytics, or runtime API request
-
-Lighthouse results measured from the production deployment on 2026-08-22:
-
-| Profile | Performance | Accessibility | Best Practices | SEO |
-| --- | ---: | ---: | ---: | ---: |
-| Mobile | 99 | 100 | 100 | 100 |
-| Desktop | 100 | 100 | 100 | 100 |
-
-Scores are measurements, not guarantees; browser, network, and hosting conditions can
-change them.
-
-## Deployment
-
-The repository is deployed as a static site on Vercel. No build command or server
-runtime is required.
-
-## License
-
-The portfolio's personal copy and resume are not licensed for reuse.
-Individual featured projects use the licenses declared in their own repositories.
-
-Originally created as a static web-development project and later redesigned into a
-professional engineering portfolio.
+Personal portfolio content is not licensed for reuse. Linked projects have their own licenses.
