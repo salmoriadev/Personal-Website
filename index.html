@@ -87,7 +87,7 @@
         >AS<span>.</span></a
       >
       <nav aria-label="Main">
-        <a href="#experience">Experience</a><a href="#work">Projects</a
+        <a href="#work">Projects</a><a href="#experience">Experience</a
         ><a href="#about">About</a><a href="#contact">Contact</a>
       </nav>
     </header>
@@ -96,10 +96,10 @@
         <div>
           <p class="label">Software engineer</p>
           <h1>Arthur <em>Salmoria</em></h1>
-          <p class="lead">
-            I work on backend systems and security at LabSEC, the computer
-            security lab at UFSC. My main project is the service Brazil’s
-            Ministry of Education uses to verify digital diplomas.
+          <p data-profile="intro" class="lead">
+            I write Go at LabSEC, the computer security lab at UFSC. These days
+            I’m working on how Brazil’s Ministry of Education verifies digital
+            diplomas.
           </p>
           <div class="links">
             <a class="button" href="mailto:salmoria.dev@gmail.com">Email me</a
@@ -119,96 +119,6 @@
           <figcaption>Florianópolis, Brazil</figcaption>
         </figure>
       </section>
-      <section id="experience" class="split">
-        <h2>Experience</h2>
-        <div>
-          <article>
-            <p class="date">Nov 2025 – Present</p>
-            <h3>LabSEC · UFSC</h3>
-            <strong>Software Engineer</strong>
-            <p>
-              I’m the primary engineer on the Digital Diploma Conformity
-              Verifier. I maintain the Go API, React app and Kubernetes
-              deployments, and work directly with the Ministry’s technical team.
-            </p>
-            <p>
-              When the signature service was offline, people sometimes saw a
-              generic timeout. I changed how the API handles that failure so the
-              verifier can tell them to try again later. A failed check and an
-              invalid diploma mean very different things.
-            </p>
-            <details>
-              <summary>Document privacy and academic records</summary>
-              <p>
-                I also masked personal identifiers in the document viewer,
-                blocked external XML references and separated Kubernetes
-                readiness checks from liveness checks.
-              </p>
-              <p>
-                Before the verifier, I worked on RRDES, a network for sharing
-                academic records. I wrote Go code that prevents institutions
-                from registering revoked diplomas and built the consent logic
-                for sharing private records between universities.
-              </p>
-              <p>
-                I worked on retention policies for Hyperledger Fabric, wrote
-                tools to test data deletion and documented the network’s
-                authentication model for the Ministry.
-              </p>
-            </details>
-          </article>
-          <article>
-            <p class="date">Sep – Nov 2026</p>
-            <h3>Nexus</h3>
-            <strong>Software Engineer · Contract, remote</strong>
-            <p>
-              I led the development of an internal CRM from the first designs
-              through launch. The sales team could follow an account’s history
-              in one place. I used a PostgreSQL queue so we could safely retry
-              events without duplicating them.
-            </p>
-            <details>
-              <summary>Forecasting and infrastructure</summary>
-              <p>
-                I also led the Data Science Engine project. I used pull request
-                history to forecast merge times and throughput up to four weeks
-                ahead, then checked the forecasts against past outcomes. I added
-                uncertainty intervals to CRM reports so a handful of deals
-                wouldn’t look like a trend.
-              </p>
-              <p>
-                I investigated discrepancies in CI usage, added monitoring for
-                Cloud Run with Terraform and replaced a long-lived key with
-                Workload Identity Federation.
-              </p>
-            </details>
-          </article>
-          <article>
-            <p class="date">Jan – Jun 2026</p>
-            <h3>
-              <a href="https://www.preparacaodatadriven.com.br" lang="pt-BR"
-                >Preparação DataDriven ↗</a
-              >
-            </h3>
-            <strong>Founder &amp; Full-Stack Developer</strong>
-            <p>
-              I started with a score calculator for students taking UFSC’s
-              entrance exam. It grew into a study planner. I worked with another
-              developer and built the subscription flow around Mercado Pago,
-              including checks for duplicate payment notifications.
-            </p>
-          </article>
-          <article>
-            <p class="date">Dec 2023 – Jun 2025</p>
-            <h3>Freelance</h3>
-            <strong>Video Editor &amp; VFX Artist</strong>
-            <p>
-              Before software, I edited videos and created visual effects for
-              clients, from the initial brief to the final cut.
-            </p>
-          </article>
-        </div>
-      </section>
       <section id="work">
         <div class="heading">
           <h2>Selected projects</h2>
@@ -218,85 +128,102 @@
         </div>
         <div class="grid">
           <article>
-            <img
-              src="assets/projects/brasa.webp"
-              width="1200"
-              height="836"
-              alt="Brasa finding a regular expression compiled on every request"
-              loading="lazy"
-            />
-            <p class="label">Go · Profiling</p>
-            <h3><a href="https://github.com/salmoriadev/brasa">Brasa ↗</a></h3>
-            <p>
-              How often do different services waste CPU on the same thing? I
-              built Brasa to compare profiles across Go services. It only opens
-              a pull request if the tests pass and a benchmark shows an
-              improvement. I tested it locally with sample services.
+            <a class="cover" href="https://github.com/salmoriadev/brasa"
+              ><img
+                src="assets/projects/brasa.webp"
+                width="1200"
+                height="836"
+                alt="Brasa terminal report showing repeated regex compilation"
+                loading="lazy"
+              />
+              <div class="label">Go · Performance</div>
+              <h3>Brasa <span aria-hidden="true">↗</span></h3></a
+            >
+            <p data-profile="brasa">
+              Compiling the same regular expression on every request is easy to
+              miss. I built Brasa to spot patterns like that across Go services.
+              It runs tests and benchmarks before opening a pull request. So far
+              I’ve tried it on local sample services.
             </p>
           </article>
           <article>
-            <img
-              src="assets/projects/nexus-market-observer.webp"
-              alt="Grafana dashboard during a replay of market data"
-              width="1440"
-              height="900"
-              loading="lazy"
-            />
-            <p class="label">Rust · Tokio · PostgreSQL</p>
-            <h3>
-              <a href="https://github.com/salmoriadev/nexus-market-observer"
-                >Nexus Market Observer ↗</a
-              >
-            </h3>
-            <p>
-              If an exchange feed skips a message, the order book can look
-              correct long after it’s out of date. My service flags the gap and
-              rebuilds the book from a fresh snapshot. This is an independent
-              project using replay data and the public testnet.
+            <a class="cover" href="https://github.com/salmoriadev/IpeSign"
+              ><img
+                src="assets/projects/ipesign.webp"
+                width="1440"
+                height="940"
+                alt="IpeSign’s options for signing and verifying PDFs"
+                loading="lazy"
+              />
+              <div class="label">Go · PostgreSQL</div>
+              <h3>IpeSign <span aria-hidden="true">↗</span></h3></a
+            >
+            <p data-profile="ipesign">
+              What if a signing certificate could only be used once? I worked on
+              a Go API and command-line tool that issue one certificate per PDF
+              and record its use in an append-only ledger. It’s a prototype for
+              exploring digital signatures.
+            </p>
+          </article>
+          <article>
+            <a class="cover" href="https://github.com/salmoriadev/FinanceBuddy"
+              ><img
+                src="assets/projects/financebuddy.webp"
+                width="1440"
+                height="940"
+                alt="FinanceBuddy’s Portuguese homepage with a sample monthly budget"
+                loading="lazy"
+              />
+              <div class="label">TypeScript · NestJS</div>
+              <h3>FinanceBuddy <span aria-hidden="true">↗</span></h3></a
+            >
+            <p data-profile="financebuddy">
+              FinanceBuddy puts everyday spending and long-term investments side
+              by side. It lets you enter transactions by hand, set budgets and
+              track how close you are to a savings goal.
+            </p>
+            <a class="demo" href="https://financebuddy-five.vercel.app/"
+              >Try the demo ↗</a
+            >
+          </article>
+          <article>
+            <a class="cover" href="https://github.com/salmoriadev/TrustWork"
+              ><img
+                src="assets/projects/trustwork-landing.webp"
+                width="1440"
+                height="940"
+                alt="TrustWork’s demo milestone with test USDC on Base Sepolia"
+                loading="lazy"
+              />
+              <div class="label">Solidity · FastAPI</div>
+              <h3>TrustWork <span aria-hidden="true">↗</span></h3></a
+            >
+            <p data-profile="trustwork">
+              A client funds a milestone and a freelancer submits the work. I
+              built the escrow contract and the code that tracks payments,
+              revisions and disputes. It runs on Base Sepolia with test USDC.
             </p>
           </article>
         </div>
         <div class="index">
-          <details open>
+          <details>
             <summary>More projects</summary>
             <dl>
               <dt>
-                <a href="https://github.com/salmoriadev/IpeSign">IpeSign ↗</a>
+                <a href="https://github.com/salmoriadev/nexus-market-observer"
+                  >Nexus Market Observer ↗</a
+                >
               </dt>
               <dd>
-                A Go API and CLI for signing PDFs. Each document gets a
-                single-use Ed25519 certificate, and PostgreSQL keeps an
-                append-only record. This is an experiment in certificate
-                management, not a qualified signature service.
+                My independent Rust project follows a testnet order book. If an
+                update goes missing, the service flags stale data and rebuilds
+                the book from a fresh snapshot.
               </dd>
               <dt>DefiPay</dt>
               <dd>
                 I built a stablecoin payments prototype on Base Sepolia. A
                 separate Rust program checks the double-entry ledger. The Pix
                 payout partner is simulated.
-              </dd>
-              <dt>
-                <a href="https://github.com/salmoriadev/TrustWork"
-                  >TrustWork ↗</a
-                >
-              </dt>
-              <dd>
-                Milestone escrow in Solidity. The contract handles revisions and
-                disputes using test USDC on Base Sepolia. Files stay with their
-                owners.
-              </dd>
-              <dt>
-                <a href="https://github.com/salmoriadev/FinanceBuddy"
-                  >FinanceBuddy ↗</a
-                >
-              </dt>
-              <dd>
-                A personal finance tracker for manually recorded expenses,
-                budgets and investments. I built the API with NestJS and
-                PostgreSQL.
-                <a href="https://financebuddy-five.vercel.app/"
-                  >Try the demo ↗</a
-                >
               </dd>
               <dt>
                 <a href="https://github.com/salmoriadev/aegisir">AegisIR ↗</a>
@@ -372,16 +299,110 @@
           </details>
         </div>
       </section>
+      <section id="experience" class="split">
+        <h2>Experience</h2>
+        <div>
+          <article>
+            <p class="date" data-profile="dates-lab">Nov 2025 – Present</p>
+            <h3>LabSEC · UFSC</h3>
+            <strong>Software Engineer</strong>
+            <p data-profile="lab">
+              I’m the primary engineer on the Digital Diploma Conformity
+              Verifier. I maintain its Go API, React interface and Kubernetes
+              deployments. I also work directly with the Ministry’s technical
+              team on changes to the checks we run.
+            </p>
+            <p data-profile="fix">
+              If the signature service is down, we now tell people to try again
+              later. They used to get a timeout with no clue what went wrong.
+            </p>
+            <details>
+              <summary>Document privacy and academic records</summary>
+              <p data-profile="privacy">
+                I also masked personal identifiers in the document viewer,
+                blocked external XML references and separated Kubernetes
+                readiness checks from liveness checks.
+              </p>
+              <p data-profile="rrdes">
+                Before the verifier, I worked on RRDES, a network for sharing
+                academic records. I wrote Go code that prevents institutions
+                from registering revoked diplomas and built the consent logic
+                for sharing private records between universities.
+              </p>
+              <p data-profile="retention">
+                I worked on retention policies for Hyperledger Fabric, wrote
+                tools to test data deletion and documented the network’s
+                authentication model for the Ministry.
+              </p>
+            </details>
+          </article>
+          <article>
+            <p class="date" data-profile="dates-nexus">Sep – Nov 2026</p>
+            <h3>Nexus</h3>
+            <strong>Software Engineer · Contract, remote</strong>
+            <p data-profile="nexus">
+              I took an internal CRM from the first sketches to launch. A lot of
+              my time went into getting account histories right, especially when
+              the same event arrived twice or a delivery failed halfway through.
+            </p>
+            <details>
+              <summary>Forecasting and infrastructure</summary>
+              <p data-profile="forecast">
+                I also led the Data Science Engine project. I used pull request
+                history to forecast merge times and throughput up to four weeks
+                ahead, then checked the forecasts against past outcomes. I added
+                uncertainty intervals to CRM reports so a handful of deals
+                wouldn’t look like a trend.
+              </p>
+              <p data-profile="cloud">
+                I investigated discrepancies in CI usage, added monitoring for
+                Cloud Run with Terraform and replaced a long-lived key with
+                Workload Identity Federation.
+              </p>
+            </details>
+          </article>
+          <article>
+            <p class="date" data-profile="dates-study">Jan – Jun 2026</p>
+            <h3>
+              <a href="https://www.preparacaodatadriven.com.br" lang="pt-BR"
+                >Preparação DataDriven ↗</a
+              >
+            </h3>
+            <strong>Founder &amp; Full-Stack Developer</strong>
+            <p data-profile="study">
+              I built a calculator for students trying to figure out their score
+              on UFSC’s entrance exam. With another developer, I turned it into
+              a study planner. I also handled subscriptions and payments through
+              Mercado Pago.
+            </p>
+          </article>
+          <article>
+            <p class="date" data-profile="dates-dev">Feb – Oct 2025</p>
+            <h3>Freelance</h3>
+            <strong>Software Engineer · Remote</strong>
+          </article>
+          <article>
+            <p class="date" data-profile="dates-video">Dec 2023 – Jun 2025</p>
+            <h3>Freelance</h3>
+            <strong>Video Editor &amp; VFX Artist</strong>
+            <p data-profile="video">
+              I edited videos and created visual effects for clients. For a few
+              months in 2025, I split my time between editing and writing
+              software.
+            </p>
+          </article>
+        </div>
+      </section>
       <section class="split" id="about">
         <h2>About me</h2>
         <div>
           <h3>Information Systems at UFSC</h3>
-          <p>
+          <p data-profile="education">
             I’m studying for a bachelor’s degree at the Federal University of
             Santa Catarina in Florianópolis. I started in March 2025 and expect
             to graduate in July 2029.
           </p>
-          <p>
+          <p data-profile="languages">
             Portuguese is my first language. I’m fluent in English and speak
             intermediate Spanish.
           </p>
@@ -438,39 +459,46 @@
             <summary>Tools and technologies</summary>
             <dl>
               <dt>Languages</dt>
-              <dd>Go, TypeScript, Python, Rust, SQL, Solidity, Java, Bash</dd>
+              <dd data-profile="skills-languages">
+                Go, TypeScript, Python, Rust, SQL, Solidity, Java, Bash
+              </dd>
               <dt>Web</dt>
-              <dd>
+              <dd data-profile="skills-web">
                 Node.js, NestJS, FastAPI, Axum, Tokio, React, Next.js, Vite,
                 Tailwind CSS
               </dd>
               <dt>Data</dt>
-              <dd>
+              <dd data-profile="skills-data">
                 PostgreSQL, Redis, CouchDB, LevelDB, Prisma, SQLx, Drizzle,
-                SQLAlchemy, Jupyter, Bayesian forecasting
+                SQLAlchemy, Jupyter, Bayesian bootstrap
               </dd>
               <dt>Security</dt>
-              <dd>
-                OAuth 2.0, OIDC, PKCE, Keycloak, mTLS, X.509, JWT, role-based
-                access control
+              <dd data-profile="skills-security">
+                OAuth 2.0/OIDC, PKCE, Keycloak, TLS/mTLS, X.509, JWT, RBAC,
+                Argon2id
               </dd>
               <dt>Blockchain</dt>
-              <dd>Hyperledger Fabric, EVM, Foundry, viem</dd>
+              <dd data-profile="skills-blockchain">
+                Hyperledger Fabric, EVM, Foundry, viem
+              </dd>
               <dt>Infrastructure</dt>
-              <dd>
+              <dd data-profile="skills-infrastructure">
                 Docker, Kubernetes, Helm, Terraform, Google Cloud, AWS, GitHub
-                Actions, GitLab CI/CD, Prometheus, Grafana
+                Actions, GitLab CI/CD, Prometheus, Grafana, Linux
               </dd>
               <dt>Testing</dt>
-              <dd>Vitest, Jest, Stryker, Postman, Semgrep, Trivy, Gitleaks</dd>
+              <dd data-profile="skills-testing">
+                Vitest, Jest, Stryker, Postman, Semgrep, Trivy, Gitleaks
+              </dd>
             </dl>
           </details>
         </div>
       </section>
       <section id="contact">
         <h2>Get in touch</h2>
-        <p>
-          I’m open to backend, platform and security roles in Brazil or remote.
+        <p data-profile="contact">
+          I’m open to remote work and roles in Brazil, especially in backend
+          engineering, platforms and security.
         </p>
         <a class="email" href="mailto:salmoria.dev@gmail.com"
           >salmoria.dev@gmail.com ↗</a

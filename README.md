@@ -8,9 +8,9 @@ Run `python3 -m http.server 8000` in the repository root and visit http://localh
 
 ## Updating the portfolio
 
-Edit the public copy in `index.html`. Check roles and dates against the public version of the master résumé, then verify project claims and links against their repositories. Keep private metrics, personal documents and unconfirmed claims out of the site. Update the metadata, social preview and sitemap when the corresponding content changes.
+Fields marked with `data-profile` are synchronized from approved public résumé fields. Preserve these attributes when editing the layout. Edit other copy in `index.html`. Check roles and dates against the public version of the master résumé, then verify project claims and links against their repositories. Keep private metrics, personal documents and unconfirmed claims out of the site. Update the metadata, social preview and sitemap when the corresponding content changes.
 
-The featured images show [Brasa](https://github.com/salmoriadev/brasa) analyzing a sample service and [Nexus Market Observer](https://github.com/salmoriadev/nexus-market-observer) replaying market data. Both are personal projects.
+Project covers use Brasa’s sample terminal output, the local IpeSign interface, the FinanceBuddy demo and TrustWork’s testnet landing page. Keep demo data separate from real user records.
 
 Before publishing, check keyboard navigation, disclosure controls, the 404 page, narrow screens and external links.
 
